@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "altlog")(type "KiCad")(uri "${KIPRJMOD}/altlog.kicad_sym")(options "")(descr "AltLog project custom symbols"))
+)

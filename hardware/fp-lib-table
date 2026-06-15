@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "altlog")(type "KiCad")(uri "${KIPRJMOD}/altlog.pretty")(options "")(descr "AltLog project footprints (MS5611, CMT-1603 buzzer)"))
+)

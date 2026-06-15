@@ -1,0 +1,32 @@
+# ── Local-only knowledge base (kept on disk for future work; not portfolio-facing) ──
+# These document internal process/architecture and are intentionally not published.
+CURRENT_STATE.md
+PROJECT_CONTEXT.md
+DATABASE_SCHEMA.md
+API_PROVIDERS.md
+
+# ── Editor / OS noise ──
+.history/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ── KiCad per-user + transient files ──
+*.kicad_prl
+*-backups/
+fp-info-cache
+~*.lck
+*.lck
+
+# ── Session backups (not used to build; git history replaces these) ──
+*.bak
+
+# ── Regenerable intermediates / reports ──
+*.dsn
+*.ses
+drc.json
+DRC.rpt
+
+# Python cache
+__pycache__/
+*.pyc

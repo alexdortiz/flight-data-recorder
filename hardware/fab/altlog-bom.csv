@@ -1,0 +1,32 @@
+Ref Designators,Qty,Value/Part,Description,Footprint,Manufacturer,MPN,Digi-Key Part #,Digi-Key URL,Amazon Search/URL,Unit Price,Line Total
+U1,1,STM32F411CEU6,MCU ARM Cortex-M4 100MHz USB (verify),UFQFPN-48,STMicroelectronics,STM32F411CEU6,,https://www.digikey.com/en/products/result?keywords=STM32F411CEU6,,3.50,3.50
+U2,1,MS5611-01BA03,Barometric pressure sensor 24-bit SPI/I2C (verify),QFN-8,TE Connectivity,MS5611-01BA03,,https://www.digikey.com/en/products/result?keywords=MS5611-01BA03,,12.00,12.00
+U3,1,LSM6DSO32,6-axis IMU accel +-32g + gyro SPI (verify),LGA-14,STMicroelectronics,LSM6DSO32TR,,https://www.digikey.com/en/products/result?keywords=LSM6DSO32TR,,5.00,5.00
+U4,1,W25Q128JVSIQ,SPI NOR flash 128Mbit 16MB (verify),SOIC-8,Winbond,W25Q128JVSIQ,,https://www.digikey.com/en/products/result?keywords=W25Q128JVSIQ,,1.20,1.20
+U5,1,AP2112K-3.3,LDO 3.3V 600mA low dropout (verify),SOT-23-5,Diodes Incorporated,AP2112K-3.3TRG1,,https://www.digikey.com/en/products/result?keywords=AP2112K-3.3TRG1,,0.40,0.40
+U6,1,MCP73831,Single-cell LiPo charger (verify),SOT-23-5,Microchip,MCP73831T-2ACI/OT,,https://www.digikey.com/en/products/result?keywords=MCP73831T-2ACI,,0.60,0.60
+U7,1,TPD2E001,USB ESD protection 2-ch array 5-pin (verify),SOT-553,Texas Instruments,TPD2E001DRLR,,https://www.digikey.com/en/products/result?keywords=TPD2E001DRLR,,0.40,0.40
+Q1,1,2N7002,N-ch MOSFET buzzer driver (verify),SOT-23,onsemi,2N7002,,https://www.digikey.com/en/products/result?keywords=2N7002,,0.10,0.10
+D1,1,LED green,Status LED green (verify),0603,Wurth Elektronik,150060GS75000,,https://www.digikey.com/en/products/result?keywords=150060GS75000,https://www.amazon.com/s?k=0603+green+LED,0.10,0.10
+D2,1,LED red,Charge status LED red (verify),0603,Wurth Elektronik,150060RS75000,,https://www.digikey.com/en/products/result?keywords=150060RS75000,https://www.amazon.com/s?k=0603+red+LED,0.10,0.10
+D3,1,Schottky 20V,Buzzer flyback 20V Schottky - OPTIONAL/DNP for piezo LS1 (verify),SOD-123,Nexperia,PMEG2005EH,,https://www.digikey.com/en/products/result?keywords=PMEG2005EH,,0.15,0.15
+J1,1,USB-C,USB-C receptacle 16-pin (verify),USB-C-SMD,GCT,USB4105-GF-A,,https://www.digikey.com/en/products/result?keywords=USB4105-GF-A,https://www.amazon.com/s?k=USB-C+receptacle+16pin+SMD,0.60,0.60
+J2,1,JST-PH 2-pin,LiPo battery connector (verify),JST_PH_2P,JST,B2B-PH-K-S,,https://www.digikey.com/en/products/result?keywords=B2B-PH-K-S,https://www.amazon.com/s?k=JST+PH+2pin+connector,0.15,0.15
+J3,1,SWD 2x5 1.27mm,Cortex debug header (verify),Header_2x5_1.27mm,Amphenol ICC,20021121-00010T4LF,,https://www.digikey.com/en/products/result?keywords=20021121-00010T4LF,https://www.amazon.com/s?k=2x5+1.27mm+SWD+header,0.50,0.50
+Y1,1,25MHz crystal,HSE crystal for USB 18pF CL (verify),Crystal_SMD_3225,Abracon,ABM8-25.000MHZ-B2-T,,https://www.digikey.com/en/products/result?keywords=ABM8-25.000MHZ-B2-T,,0.40,0.40
+FB1,1,Ferrite bead,AVDD sensor-rail ferrite 600ohm@100MHz 2A (verify),0603,Murata,BLM18PG600SN1D,,https://www.digikey.com/en/products/result?keywords=BLM18PG600SN1D,,0.10,0.10
+SW1,1,Tactile button,Arm/erase pushbutton SMD (verify),Button_SMD,Omron,B3U-1000P,,https://www.digikey.com/en/products/result?keywords=B3U-1000P,https://www.amazon.com/s?k=SMD+tactile+button,0.25,0.25
+LS1,1,PKMCS0909E,Piezo transducer 9x9mm SMD externally driven (verify),Buzzer_9x9mm,Murata,PKMCS0909E3000-R1,,https://www.digikey.com/en/products/result?keywords=PKMCS0909E3000-R1,https://www.amazon.com/s?k=SMD+piezo+buzzer+9mm,0.90,0.90
+"C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12",12,0.1µF,Decoupling cap 0.1uF 50V X7R (verify),0402,Samsung,CL05B104KO5NNNC,,https://www.digikey.com/en/products/result?keywords=CL05B104KO5NNNC,,0.02,0.24
+"C13,C14,C15",3,10µF,Bulk cap 10uF 16V X7R (verify),0805,Samsung,CL21A106KOQNNNG,,https://www.digikey.com/en/products/result?keywords=CL21A106KOQNNNG,,0.12,0.36
+C16,1,4.7µF,VDDA cap 4.7uF 16V X7R (verify),0603,Samsung,CL10A475KO8NNNC,,https://www.digikey.com/en/products/result?keywords=CL10A475KO8NNNC,,0.10,0.10
+C17,1,2.2µF,STM32 VCAP 2.2uF low-ESR X7R (verify),0603,Samsung,CL10B225KO8NNNC,,https://www.digikey.com/en/products/result?keywords=CL10B225KO8NNNC,,0.10,0.10
+"C18,C19",2,1µF,USB/LDO cap 1uF 16V X7R (verify),0402,Samsung,CL05A105KA5NQNC,,https://www.digikey.com/en/products/result?keywords=CL05A105KA5NQNC,,0.05,0.10
+"C20,C21",2,27pF,Crystal load cap 27pF C0G (ABM8 CL=18pF confirmed) (verify),0402,Samsung,CL05C270JB5NNNC,,https://www.digikey.com/en/products/result?keywords=CL05C270JB5NNNC,,0.02,0.04
+"R1,R2",2,5.1kΩ,USB-C CC pull-down 1% (verify),0402,Yageo,RC0402FR-075K1L,,https://www.digikey.com/en/products/result?keywords=RC0402FR-075K1L,,0.02,0.04
+R3,1,10kΩ,BOOT0 pull-down 1% (verify),0402,Yageo,RC0402FR-0710KL,,https://www.digikey.com/en/products/result?keywords=RC0402FR-0710KL,,0.02,0.02
+R4,1,4.7kΩ,Charger PROG resistor 1% ~213mA (verify),0402,Yageo,RC0402FR-074K7L,,https://www.digikey.com/en/products/result?keywords=RC0402FR-074K7L,,0.02,0.02
+"R5,R6",2,1kΩ,LED series resistor 1% (verify),0402,Yageo,RC0402FR-071KL,,https://www.digikey.com/en/products/result?keywords=RC0402FR-071KL,,0.02,0.04
+R7,1,100Ω,MOSFET gate resistor 1% (verify),0402,Yageo,RC0402FR-07100RL,,https://www.digikey.com/en/products/result?keywords=RC0402FR-07100RL,,0.02,0.02
+R8,1,100kΩ,MOSFET gate pull-down 1% (verify),0402,Yageo,RC0402FR-07100KL,,https://www.digikey.com/en/products/result?keywords=RC0402FR-07100KL,,0.02,0.02
+,,,,,,,,,,Grand Total,27.55
